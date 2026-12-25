@@ -1,0 +1,47 @@
+{
+  "name": "ophelia",
+  "version": "0.1.0",
+  "description": "All-in-one open-source fine-art design system: Icons, UI Components, Motion, and Styling Tokens.",
+  "license": "MIT",
+  "dependencies": [],
+  "pillars": {
+    "icons": {
+      "count": 42,
+      "grid": "24x24",
+      "formats": ["svg", "react-tsx", "css-data-uri"]
+    },
+    "components": {
+      "count": 10,
+      "items": [
+        "button",
+        "input",
+        "badge",
+        "tabs",
+        "switch",
+        "card",
+        "dialog",
+        "accordion",
+        "tooltip",
+        "dropdown"
+      ],
+      "dependencies": "none"
+    },
+    "motion": {
+      "count": 6,
+      "engine": "css-gpu",
+      "items": [
+        "still-water",
+        "inked-stroke",
+        "drift",
+        "petal-fall",
+        "veil-reveal",
+        "gentle-breath"
+      ]
+    },
+    "styling": {
+      "engine": "css-custom-properties",
+      "themes": ["light", "dark"],
+      "palettes": ["cotton-rag", "river-willow", "dried-rosemary", "dusk-stream"]
+    }
+  }
+}
